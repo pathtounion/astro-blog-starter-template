@@ -21,14 +21,14 @@ const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
 			}
 			.hero-image {
 				/* width: 100%; */
-				width: 300px;
+				height: 300px;
 			}
 			.hero-image img {
 				display: block;
 				margin: 0 auto;
 				border-radius: 12px;
 				box-shadow: var(--box-shadow);
-                                height: auto;
+                                width: auto;
 			}
 			.prose {
 				width: 720px;
@@ -61,7 +61,7 @@ const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
 		<main>
 			<article>
 				<div class="hero-image">
-					{heroImage && <img width="300px" height="auto" src={heroImage} alt="" />}
+					{heroImage && <img width="auto" height="300px" src={heroImage} alt="" />}
 				</div>
 				<div class="prose">
 					<div class="title">
